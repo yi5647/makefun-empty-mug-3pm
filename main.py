@@ -6,6 +6,8 @@ teams up with the coffee machine, so the guilt comes from two
 appliances at once.
 Revised: "the keyboard's winning" gives the 3 p.m. slump a
 concrete enemy instead of a generic tired feeling.
+Checked after running it: 114 characters, inside the 160 cap,
+and it opens as a text message, not a narration.
 """
 import os
 
